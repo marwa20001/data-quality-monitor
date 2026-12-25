@@ -39,7 +39,7 @@ echo $?                                               # 1 if errors or significa
 | Negative `tenure` | 5 |
 | Unknown `PaymentMethod` "Crypto wallet" | 70 |
 | Duplicated `customerID` | 20 |
-| 15% price rise for all fibre customers | 1,545 |
+| 15% price rise for all fibre customers | 1,553 |
 
 Results (spec inferred from the reference with a 5% range margin, plus an ID format rule):
 
