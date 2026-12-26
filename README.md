@@ -31,7 +31,7 @@ echo $?                                               # 1 if errors or significa
 
 ## Demonstration on public data
 
-`examples/telco_demo.py` uses the [IBM Telco churn sample](https://github.com/IBM/telco-customer-churn-on-icp4d) (7,043 customers). The file is shuffled and split in half: the first half is the reference, the second half is a "new batch" from the same source. A corrupted copy of the new half is then made with five known problems:
+`examples/telco_demo.py` uses the [IBM Telco churn sample](https://github.com/IBM/telco-customer-churn-on-icp4d) (7,043 customers; published by IBM under the Apache License 2.0, downloaded at run time and not committed here). The file is shuffled and split in half: the first half is the reference, the second half is a "new batch" from the same source. A corrupted copy of the new half is then made with five known problems:
 
 | Injected problem | Rows |
 |---|---|
